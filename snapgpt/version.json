@@ -1,8 +1,8 @@
 {
   "packageName": "kr.snapgpt.vision",
-  "versionCode": 52,
-  "versionName": "0.4.3",
+  "versionCode": 53,
+  "versionName": "0.4.4",
   "apk": "SnapGPT-Vision.apk",
   "size": 152511,
-  "sha256": "79ef94022e650ac6daf1ffaadd94e5048f279d6b5a2e39a93cffc7788dfcdde8"
+  "sha256": "014735791e2bf25e3ef5bd53d2627adf96538643d53e8901372218ffd59a18f7"
 }
